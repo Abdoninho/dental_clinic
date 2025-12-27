@@ -1,0 +1,5 @@
+/* src/App.css */
+/* Keep it minimal. Bootstrap will handle most styling. */
+#root {
+  min-height: 100vh;
+}

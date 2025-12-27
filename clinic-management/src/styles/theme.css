@@ -1,0 +1,181 @@
+/* src/styles/theme.css */
+/* Soft Clinic Theme (Mint / Teal) */
+
+:root {
+  --cms-primary: #14b8a6;         /* teal */
+  --cms-primary-dark: #0f766e;    /* darker teal */
+  --cms-accent: #a7f3d0;          /* mint */
+  --cms-bg: #f7fbfa;              /* very light mint background */
+  --cms-surface: #ffffff;         /* cards */
+  --cms-text: #0f172a;            /* slate-900 */
+  --cms-muted: #64748b;           /* slate-500 */
+  --cms-border: #e2e8f0;          /* slate-200 */
+}
+
+body {
+  background: var(--cms-bg);
+  color: var(--cms-text);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Navbar */
+.cms-navbar {
+  background: linear-gradient(90deg, var(--cms-primary-dark), var(--cms-primary));
+}
+
+.cms-brand {
+  letter-spacing: 0.3px;
+}
+
+.cms-navlink {
+  opacity: 0.9;
+}
+
+.cms-navlink:hover {
+  opacity: 1;
+}
+
+.cms-active {
+  opacity: 1;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Cards */
+.cms-card {
+  background: var(--cms-surface);
+  border: 1px solid var(--cms-border);
+  border-radius: 18px;
+}
+
+.cms-shadow {
+  box-shadow: 0 14px 40px rgba(15, 118, 110, 0.12);
+}
+
+/* Buttons */
+.cms-btn {
+  background: var(--cms-primary);
+  border-color: var(--cms-primary);
+  color: #fff;
+}
+
+.cms-btn:hover {
+  background: var(--cms-primary-dark);
+  border-color: var(--cms-primary-dark);
+  color: #fff;
+}
+
+.cms-btn-outline {
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #fff;
+}
+
+.cms-btn-outline:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+/* Inputs */
+.cms-input:focus {
+  border-color: var(--cms-primary);
+  box-shadow: 0 0 0 0.2rem rgba(20, 184, 166, 0.25);
+}
+
+/* Badge styles (optional) */
+.cms-badge-paid {
+  background: rgba(20, 184, 166, 0.15);
+  color: var(--cms-primary-dark);
+  border: 1px solid rgba(20, 184, 166, 0.35);
+}
+
+.cms-badge-warning {
+  background: rgba(245, 158, 11, 0.12);
+  color: #92400e;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.cms-badge-danger {
+  background: rgba(239, 68, 68, 0.10);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+
+/* Optional: improve navbar contrast in dark theme */
+.theme-dark .cms-navbar {
+  filter: brightness(0.95);
+}
+
+/* Optional: cards look better in dark */
+.theme-dark .cms-card {
+  background: rgba(255,255,255,0.03);
+}
+:root {
+  --cms-bg: #f6f8fb;
+  --cms-text: #111827;
+  --cms-card: #ffffff;
+  --cms-border: #e5e7eb;
+}
+
+.theme-dark {
+  --cms-bg: #0b1220;
+  --cms-text: #e5e7eb;
+  --cms-card: #0f172a;
+  --cms-border: rgba(255, 255, 255, 0.12);
+}
+
+/* Apply globally */
+body {
+  background: var(--cms-bg) !important;
+  color: var(--cms-text) !important;
+}
+
+/* Your custom UI */
+.cms-card {
+  background: var(--cms-card) !important;
+  border-color: var(--cms-border) !important;
+}
+
+
+/* Footer (matches navbar theme) */
+.cms-footer {
+  background: #0f8f85; /* adjust if your navbar uses different */
+  color: #fff;
+}
+
+.cms-footer-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 18px;
+  height: 100%;
+}
+
+.cms-footer-link {
+  color: #eaffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cms-footer-link:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.cms-footer-line {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.cms-footer-gap {
+  margin-top: 70px;      /* increase/decrease as you like */
+}
+
+/* space between page content and footer */
+.cms-main {
+  padding-bottom: 120px; /* increase/decrease as you like */
+}

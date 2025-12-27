@@ -1,0 +1,13 @@
+/* src/index.css */
+/* Bootstrap-friendly reset */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f8f9fa; /* light gray like Bootstrap */
+  color: #20568c;      /* Bootstrap text color #212529; */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}

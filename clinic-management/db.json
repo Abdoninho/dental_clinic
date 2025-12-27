@@ -1,0 +1,651 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@clinic.com",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Admin User",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "username": "reception",
+      "email": "reception@clinic.com",
+      "password": "user123",
+      "role": "receptionist",
+      "name": "Receptionist",
+      "isActive": true
+    },
+    {
+      "id": "3",
+      "username": "doc1",
+      "email": "doc1@clinic.com",
+      "password": "doc123",
+      "role": "doctor",
+      "name": "Dr. Doctor 1",
+      "doctorId": 1,
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "username": "doc2",
+      "email": "doc2@clinic.com",
+      "password": "doc123",
+      "role": "doctor",
+      "name": "Dr. Doctor 2",
+      "doctorId": 2,
+      "isActive": true
+    },
+    {
+      "id": "d843",
+      "username": "solaya",
+      "email": "abdelrahman.naser958@gmail.com",
+      "password": "abdo",
+      "role": "patient",
+      "name": "abdo",
+      "patientId": "e547",
+      "isActive": true
+    },
+    {
+      "id": "8077",
+      "username": "abdelrahman",
+      "email": "abdelrahman.naser971@gmail.com",
+      "password": "123",
+      "role": "patient",
+      "name": "leo",
+      "patientId": "f8a4",
+      "isActive": true
+    }
+  ],
+  "patients": [
+    {
+      "id": "1",
+      "fullName": "Ahmed Ali",
+      "phone": "0100000000",
+      "age": 30,
+      "gender": "M",
+      "createdAt": "2025-12-01",
+      "patientCode": "PT-0001",
+      "address": "Cairo",
+      "notes": ""
+    },
+    {
+      "id": "e547",
+      "fullName": "abdo",
+      "phone": "01010688162",
+      "age": 21,
+      "gender": "M",
+      "address": "forty_compound ",
+      "notes": "",
+      "createdAt": "2025-12-26",
+      "patientCode": "PT-e547"
+    },
+    {
+      "id": "d227",
+      "fullName": "zeko",
+      "phone": "01010688162",
+      "age": 21,
+      "gender": "M",
+      "address": "hilali",
+      "notes": "aa",
+      "createdAt": "2025-12-26",
+      "patientCode": "PT-d227"
+    },
+    {
+      "id": "f8a4",
+      "fullName": "leo",
+      "phone": "01000000000",
+      "age": 21,
+      "gender": "M",
+      "address": "hilali",
+      "notes": "",
+      "createdAt": "2025-12-26",
+      "patientCode": "PT-f8a4"
+    }
+  ],
+  "appointmentRequests": [
+    {
+      "id": "1",
+      "patientName": "Sara Hassan",
+      "phone": "0155555555",
+      "preferredDate": "2025-12-25",
+      "preferredTime": "10:00",
+      "reason": "General Checkup",
+      "status": "rejected",
+      "requestedAt": "2025-12-15",
+      "rejectionReason": "no category",
+      "decidedBy": "2",
+      "decidedAt": "2025-12-26T19:33:03.415Z"
+    },
+    {
+      "id": "df4b",
+      "patientId": "e547",
+      "serviceCategory": "Oral and Maxillofacial Surgery",
+      "preferredDate": "2025-12-24",
+      "preferredTime": "10:27",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-26T19:26:58.147Z",
+      "assignedDoctorId": 1,
+      "appointmentId": "d319",
+      "decidedBy": "2",
+      "decidedAt": "2025-12-26T19:32:47.479Z"
+    },
+    {
+      "id": "0d9c",
+      "patientId": "e547",
+      "serviceCategory": "Dental Public Health",
+      "preferredDate": "2025-12-24",
+      "preferredTime": "12:52",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-26T20:51:07.978Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "855c",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-26T20:55:36.792Z"
+    },
+    {
+      "id": "c0c1",
+      "patientId": "f8a4",
+      "serviceCategory": "Restorative Dentistry",
+      "preferredDate": "2025-12-27",
+      "preferredTime": "17:48",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-26T23:48:55.312Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "9d2c",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T00:00:54.695Z"
+    },
+    {
+      "id": "4708",
+      "patientId": "f8a4",
+      "serviceCategory": "Oral and Maxillofacial Surgery",
+      "preferredDate": "2025-12-26",
+      "preferredTime": "06:55",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-26T23:51:19.168Z",
+      "assignedDoctorId": 1,
+      "appointmentId": "7cfc",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T00:00:41.998Z"
+    },
+    {
+      "id": "44ac",
+      "patientId": "e547",
+      "serviceCategory": "Oral Pathology",
+      "preferredDate": "2025-12-27",
+      "preferredTime": "22:20",
+      "note": "mn",
+      "status": "approved",
+      "createdAt": "2025-12-27T01:11:07.713Z",
+      "assignedDoctorId": 1,
+      "appointmentId": "6e66",
+      "invoiceId": "3ca6",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T01:19:36.530Z"
+    },
+    {
+      "id": "7b6b",
+      "patientId": "e547",
+      "serviceCategory": "Endodontics",
+      "preferredDate": "2025-12-31",
+      "preferredTime": "08:07",
+      "note": "www",
+      "status": "approved",
+      "createdAt": "2025-12-27T02:03:50.964Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "8961",
+      "invoiceId": "459d",
+      "decidedBy": "2",
+      "decidedAt": "2025-12-27T02:16:50.558Z"
+    },
+    {
+      "id": "b49c",
+      "patientId": "e547",
+      "serviceCategory": "Pediatric Dentistry",
+      "preferredDate": "2025-12-31",
+      "preferredTime": "09:09",
+      "note": "mn",
+      "status": "approved",
+      "createdAt": "2025-12-27T02:04:10.433Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "2836",
+      "invoiceId": "72d8",
+      "decidedBy": "2",
+      "decidedAt": "2025-12-27T02:06:30.132Z"
+    },
+    {
+      "id": "8916",
+      "patientId": "e547",
+      "serviceCategory": "General Dentistry",
+      "preferredDate": "2026-01-01",
+      "preferredTime": "08:37",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-27T02:34:31.167Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "7ba2",
+      "invoiceId": "fa43",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T02:35:53.633Z"
+    },
+    {
+      "id": "b99f",
+      "patientId": "e547",
+      "serviceCategory": "Aesthetic Dentistry",
+      "preferredDate": "2025-12-31",
+      "preferredTime": "10:40",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-27T02:35:13.655Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "f54e",
+      "invoiceId": "c775",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T02:36:11.159Z"
+    },
+    {
+      "id": "a66c",
+      "patientId": "e547",
+      "serviceCategory": "Endodontics",
+      "preferredDate": "2025-12-27",
+      "preferredTime": "08:40",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-27T02:37:25.291Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "4400",
+      "invoiceId": "6f9b",
+      "decidedBy": "1",
+      "decidedAt": "2025-12-27T02:37:43.671Z"
+    },
+    {
+      "id": "0045",
+      "patientId": "e547",
+      "serviceCategory": "General Dentistry",
+      "preferredDate": "2025-12-27",
+      "preferredTime": "02:37",
+      "note": "",
+      "status": "approved",
+      "createdAt": "2025-12-27T08:33:56.278Z",
+      "assignedDoctorId": 2,
+      "appointmentId": "4ef9",
+      "invoiceId": "8977",
+      "decidedBy": "2",
+      "decidedAt": "2025-12-27T08:34:29.564Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "3",
+      "fullName": "doc1",
+      "specialty": "Orthodontics / Jaw & Bite / Aligners",
+      "phone": "0111111111",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "fullName": "doc2",
+      "specialty": "Cosmetic / Prosthodontics / Restorative",
+      "phone": "0122222222",
+      "isActive": true
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "patientId": 1,
+      "doctorId": 1,
+      "date": "2025-12-21",
+      "time": "14:30",
+      "status": "completed",
+      "notes": "First visit",
+      "createdBy": 2,
+      "createdAt": "2025-12-20",
+      "fee": 300,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "d319",
+      "patientId": "e547",
+      "doctorId": 1,
+      "date": "2025-12-24",
+      "time": "10:27",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "2",
+      "createdAt": "2025-12-26",
+      "fee": 300,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "855c",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-24",
+      "time": "12:52",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-26",
+      "fee": 300,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "7cfc",
+      "patientId": "f8a4",
+      "doctorId": 1,
+      "date": "2025-12-26",
+      "time": "06:55",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "9d2c",
+      "patientId": "f8a4",
+      "doctorId": 2,
+      "date": "2025-12-27",
+      "time": "17:48",
+      "status": "cancelled",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "6e66",
+      "patientId": "e547",
+      "doctorId": 1,
+      "date": "2025-12-27",
+      "time": "22:20",
+      "status": "completed",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "2836",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-31",
+      "time": "09:09",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "2",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "8961",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-31",
+      "time": "08:07",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "2",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "7ba2",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2026-01-01",
+      "time": "08:37",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "f54e",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-31",
+      "time": "10:40",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "4400",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-27",
+      "time": "08:40",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "4ef9",
+      "patientId": "e547",
+      "doctorId": 2,
+      "date": "2025-12-27",
+      "time": "02:37",
+      "status": "upcoming",
+      "notes": "",
+      "createdBy": "2",
+      "createdAt": "2025-12-27",
+      "fee": 450,
+      "paymentStatus": "unpaid"
+    }
+  ],
+  "equipments": [
+    {
+      "id": "1",
+      "name": "Dental Implant Fixture",
+      "category": "Implant Dentistry",
+      "price": 8500,
+      "stock": 12,
+      "supplier": "Straumann",
+      "createdAt": "2025-12-10"
+    },
+    {
+      "id": "2",
+      "name": "Orthodontic Brackets Kit",
+      "category": "Orthodontics",
+      "price": 2200,
+      "stock": 20,
+      "supplier": "3M",
+      "createdAt": "2025-12-10"
+    },
+    {
+      "id": "3",
+      "name": "Composite Filling Kit",
+      "category": "Restorative Dentistry",
+      "price": 950,
+      "stock": 30,
+      "supplier": "GC",
+      "createdAt": "2025-12-10"
+    },
+    {
+      "id": "4",
+      "name": "Dental X-Ray Sensor",
+      "category": "Radiology",
+      "price": 16000,
+      "stock": 3,
+      "supplier": "Dentsply Sirona",
+      "createdAt": "2025-12-10"
+    },
+    {
+      "name": "taqweeem",
+      "category": "implant Denad",
+      "price": 2500,
+      "stock": 44,
+      "description": "adasd",
+      "updatedAt": "2025-12-26T21:36:08.063Z",
+      "id": "c632"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "1",
+      "invoiceType": "medicine",
+      "patientId": 1,
+      "appointmentId": 1,
+      "items": [
+        {
+          "medicineId": 2,
+          "name": "Fucidin Cream",
+          "qty": 1,
+          "unitPrice": 60,
+          "lineTotal": 60
+        },
+        {
+          "medicineId": 1,
+          "name": "Panadol",
+          "qty": 10,
+          "unitPrice": 5,
+          "lineTotal": 50
+        }
+      ]
+    },
+    {
+      "id": "fa43",
+      "invoiceType": "exam",
+      "appointmentId": "7ba2",
+      "patientId": "e547",
+      "doctorId": 2,
+      "total": 450,
+      "amount": 450,
+      "status": "paid",
+      "paidAmount": 450,
+      "balanceDue": 0,
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "note": "Exam fee invoice",
+      "updatedAt": "2025-12-27T02:36:03.904Z"
+    },
+    {
+      "id": "c775",
+      "invoiceType": "exam",
+      "appointmentId": "f54e",
+      "patientId": "e547",
+      "doctorId": 2,
+      "total": 450,
+      "amount": 450,
+      "status": "paid",
+      "paidAmount": 4500,
+      "balanceDue": 0,
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "note": "Exam fee invoice",
+      "updatedAt": "2025-12-27T02:36:22.171Z"
+    },
+    {
+      "id": "6f9b",
+      "invoiceType": "exam",
+      "appointmentId": "4400",
+      "patientId": "e547",
+      "doctorId": 2,
+      "total": 450,
+      "amount": 450,
+      "status": "partial",
+      "paidAmount": 300,
+      "balanceDue": 150,
+      "createdBy": "1",
+      "createdAt": "2025-12-27",
+      "note": "Exam fee invoice",
+      "updatedAt": "2025-12-27T02:38:44.516Z"
+    },
+    {
+      "id": "8977",
+      "invoiceType": "exam",
+      "appointmentId": "4ef9",
+      "patientId": "e547",
+      "doctorId": 2,
+      "total": 450,
+      "amount": 450,
+      "status": "paid",
+      "paidAmount": 450,
+      "balanceDue": 0,
+      "createdBy": "2",
+      "createdAt": "2025-12-27",
+      "note": "Exam fee invoice",
+      "updatedAt": "2025-12-27T08:37:42.914Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "c132",
+      "invoiceId": "fa43",
+      "amount": 450,
+      "method": "cash",
+      "paidAt": "2025-12-27T02:36:03.871Z",
+      "receivedBy": "1",
+      "note": ""
+    },
+    {
+      "id": "b7eb",
+      "invoiceId": "c775",
+      "amount": 4500,
+      "method": "cash",
+      "paidAt": "2025-12-27T02:36:22.147Z",
+      "receivedBy": "1",
+      "note": ""
+    },
+    {
+      "id": "0eb3",
+      "invoiceId": "6f9b",
+      "amount": 300,
+      "method": "cash",
+      "paidAt": "2025-12-27T02:38:44.493Z",
+      "receivedBy": "1",
+      "note": ""
+    },
+    {
+      "id": "880d",
+      "invoiceId": "8977",
+      "amount": 100,
+      "method": "card",
+      "paidAt": "2025-12-27T08:36:22.665Z",
+      "receivedBy": "2",
+      "note": ""
+    },
+    {
+      "id": "816f",
+      "invoiceId": "8977",
+      "amount": 350,
+      "method": "cash",
+      "paidAt": "2025-12-27T08:37:42.897Z",
+      "receivedBy": "2",
+      "note": ""
+    }
+  ],
+  "settings": [
+    {
+      "id": "1",
+      "clinicName": "dental clinic",
+      "phone": "01000000000",
+      "address": "Cairo",
+      "examFee": 450,
+      "currency": "EGP",
+      "updatedAt": "2025-12-26T23:40:35.402Z"
+    }
+  ]
+}
